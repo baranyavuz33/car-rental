@@ -8,7 +8,7 @@
   <artifactId>car-rental</artifactId>
   <version>1.0.0</version>
   <packaging>jar</packaging>
-  <name>Car Rental MIS</name>
+  <name>DriveLog CLI</name>
 
   <properties>
     <maven.compiler.release>25</maven.compiler.release>

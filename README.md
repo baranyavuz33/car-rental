@@ -1,6 +1,6 @@
-# Car Rental MIS
+# DriveLog CLI
 
-A small terminal-based Car Rental Management Information System.
+**DriveLog CLI** is a terminal-based Car Rental & Fleet Management System (team **DriveDevs**).
 It is the term project for **BIM2005 Computer Programming III (Fall 2026)**.
 
 You manage cars and customers, rent cars out, return them (with an automatic late fee) and look at reports.
@@ -93,7 +93,7 @@ Values with spaces need quotes: `--name "Alice Smith"`.
 
 ```
 $ java -jar target/car-rental.jar --data-dir ./data
-Car Rental MIS 1.0.0. Data folder: /home/user/project/data
+DriveLog CLI 1.0.0. Data folder: /home/user/project/data
 Type 'help' for commands, 'exit' to quit.
 car-rental> car add --plate "34 ABC 123" --brand Toyota --model Corolla --year 2020 --rate 40
 Car 1 added.

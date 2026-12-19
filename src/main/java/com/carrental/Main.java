@@ -21,7 +21,7 @@ public final class Main {
     static final long AUTO_SAVE_SECONDS = 60;
 
     static final String USAGE = """
-            Car Rental MIS
+            DriveLog CLI - Terminal-Based Car Rental & Fleet Management System
             Usage: java -jar car-rental.jar [--data-dir <path>] [--help] [--version]
 
             Options:
@@ -55,7 +55,7 @@ public final class Main {
                         return 0;
                     }
                     case "--version" -> {
-                        out.println("car-rental " + VERSION);
+                        out.println("DriveLog CLI " + VERSION);
                         return 0;
                     }
                     case "--data-dir" -> {
@@ -113,7 +113,7 @@ public final class Main {
         Runtime.getRuntime().addShutdownHook(shutdownHook);
 
         try {
-            out.println("Car Rental MIS " + VERSION + ". Data folder: " + dataDir.toAbsolutePath());
+            out.println("DriveLog CLI " + VERSION + ". Data folder: " + dataDir.toAbsolutePath());
             out.println("Type 'help' for commands, 'exit' to quit.");
             BufferedReader reader = new BufferedReader(new InputStreamReader(stdin, StandardCharsets.UTF_8));
             new Cli(service, out, err).run(reader);
