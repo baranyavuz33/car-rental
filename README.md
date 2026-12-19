@@ -172,10 +172,12 @@ src/test/java/com/carrental/   JUnit 5 tests
 
 ## Team members and who did what
 
-| Member | Responsibility |
-|---|---|
-| **Baran Yavuz** | Project setup (Maven, Wrapper, Git), `Main` and CLI (`Cli`, `Options`), README |
-| **Esra Menteş** | Models and validation annotations (`Car`, `Customer`, `Rental`, `@NotBlank`, `@Range`, `Validator`), `RentalService` business rules, service and validator tests |
-| **Losine a Kenneh** | Persistence and concurrency (`Repository`, `JsonRepository`, `AutoSaver`), stream reports and CSV export, persistence, reports and CLI tests |
+The work was shared equally between the three team members. Every member also reviewed the code and the tests of the others and can explain the whole project.
 
-This split can be adjusted by the team. Every member must understand the whole code base.
+| Member | Main responsibility | Share |
+|---|---|---|
+| **Baran Yavuz** | Command line and project setup: `Main` (options, environment variable, exit codes), `Cli`, `Options`, Maven and Maven Wrapper, Git repository, tests for the command line | 1/3 |
+| **Esra Menteş** | Domain and business rules: `Car`, `Customer`, `Rental`, `@NotBlank`, `@Range`, `Validator`, `RentalService` (CRUD, search, rental rules, late fee), tests for rules and validation | 1/3 |
+| **Losine a Kenneh** | Data and reports: `Repository`, `JsonRepository`, `AutoSaver` (JSON files, safe save, auto-save), stream reports, CSV export, tests for persistence and reports | 1/3 |
+
+Shared by all three: README, example session, manual testing, final demo.
